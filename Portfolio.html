@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Aman | Portfolio</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom Tailwind Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            darkBg: "#0f172a",
+            cardBg: "#020617",
+            accent: "#38bdf8"
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-darkBg text-gray-300 font-sans">
+
+  <!-- Navbar -->
+  <nav class="flex justify-between items-center px-8 py-5">
+    <h1 class="text-xl font-bold text-white">Aman.dev</h1>
+    <ul class="flex gap-6 text-sm">
+      <li><a href="#about" class="hover:text-accent">About</a></li>
+      <li><a href="#skills" class="hover:text-accent">Skills</a></li>
+      <li><a href="#contact" class="hover:text-accent">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="flex flex-col md:flex-row items-center justify-center gap-12 px-8 py-20">
+
+    <!-- Profile Image -->
+    <img 
+      src="image/profile.jpg.jpeg"
+      alt="Profile Picture"
+      class="w-48 h-48 rounded-full object-cover border-4 border-accent shadow-lg"
+    />
+
+    <!-- Intro -->
+    <div class="max-w-xl text-center md:text-left">
+      <h2 class="text-4xl font-bold text-white mb-4">
+        Hi, I'm <span class="text-accent">Aman</span>
+      </h2>
+      <p class="text-gray-400 leading-relaxed">
+        A passionate developer interested in building modern web and blockchain solutions.
+        I enjoy learning new technologies and creating efficient, scalable applications.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="px-8 py-16 bg-cardBg">
+    <h3 class="text-3xl font-bold text-white mb-6 text-center">About Me</h3>
+    <p class="max-w-3xl mx-auto text-center text-gray-400 leading-relaxed">
+      I have experience in <span class="text-accent">Python</span> and 
+      <span class="text-accent">Web Development</span>.  
+      Currently, I am learning and working on 
+      <span class="text-accent">Blockchain Development</span> and completing my 
+      <span class="text-accent">Full Stack Web Development</span> journey, 
+      as it plays an important role in blockchain-based applications.
+    </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="px-8 py-16">
+    <h3 class="text-3xl font-bold text-white mb-10 text-center">Skills</h3>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+
+      <!-- Current Skills -->
+      <div class="bg-cardBg p-6 rounded-xl shadow-lg">
+        <h4 class="text-xl font-semibold text-accent mb-4">Skills I Have</h4>
+        <ul class="space-y-2">
+          <li>✔ Python</li>
+          <li>✔ Web Development (HTML, CSS, JavaScript)</li>
+        </ul>
+      </div>
+
+      <!-- Learning Skills -->
+      <div class="bg-cardBg p-6 rounded-xl shadow-lg">
+        <h4 class="text-xl font-semibold text-accent mb-4">Currently Learning</h4>
+        <ul class="space-y-2">
+          <li>⏳ Blockchain Development</li>
+          <li>⏳ Full Stack Web Development</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="px-8 py-16 bg-cardBg text-center">
+    <h3 class="text-3xl font-bold text-white mb-6">Contact Me</h3>
+    <p class="text-gray-400 mb-6">
+      Interested in collaborating or hiring me?
+    </p>
+    <a href="mailto:your-email@example.com"
+       class="inline-block px-6 py-3 bg-accent text-black font-semibold rounded-lg hover:opacity-80 transition">
+      Get in Touch
+    </a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-6 text-gray-500 text-sm">
+    © 2026 Aman. Built with HTML & Tailwind CSS.
+  </footer>
+
+</body>
+</html>
